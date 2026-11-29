@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-11-28",
+  "generated_date": "2026-11-29",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -303,9 +303,33 @@
         "published_date": "2026-11-28",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/28c.htm",
         "content_type": "policy_news",
         "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "行政長官主持首日二○二六年度勳銜頒授典禮（附短片）",
+        "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112700313.htm",
+        "published_date": "2026-11-28",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/28c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "勞工顧問委員會僱員代表選舉結果",
+        "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112700264.htm",
+        "published_date": "2026-11-28",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/28c.htm",
+        "content_type": "policy_news",
+        "category": "security_law",
         "subtopic": "",
         "is_urgent": false
       },
@@ -572,34 +596,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "立法會：醫務衞生局局長就「檢視醫療保險成效，提升醫療服務效率」議員議案開場發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500621.htm",
-        "published_date": "2026-11-25",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/25c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會：運輸及物流局局長就《2026年税務（修訂）（與航運有關的活動及實物大宗商品交易的税務寬減）條例草案》動議修正案發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500571.htm",
-        "published_date": "2026-11-25",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/25c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-11-28"
+  "jobs_last_updated": "2026-11-29"
 }
