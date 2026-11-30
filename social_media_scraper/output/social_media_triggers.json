@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-11-29",
+  "generated_date": "2026-11-30",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -298,6 +298,30 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "行政長官祝賀神舟二十三號載人飛行任務取得圓滿成功",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112900502.htm",
+        "published_date": "2026-11-30",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "行政長官主持第二日二○二六年度勳銜頒授典禮（附短片）",
+        "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112700336.htm",
+        "published_date": "2026-11-29",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/29c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
         "title": "財政司司長率領代表團與荷蘭金融及創科界交流（附圖／短片）",
         "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112800074.htm",
         "published_date": "2026-11-28",
@@ -572,34 +596,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "行政長官出席香港中華總商會第55屆會董就職典禮晚宴致辭（只有中文）（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500594.htm",
-        "published_date": "2026-11-25",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/25c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會：醫務衞生局局長就動議二讀《藥物及醫療器械監督管理中心條例草案》發言全文（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500389.htm",
-        "published_date": "2026-11-25",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/25c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-11-29"
+  "jobs_last_updated": "2026-11-30"
 }
