@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-11-30",
+  "generated_date": "2026-12-01",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -28,9 +28,9 @@
       },
       {
         "title": "二級懲教助理",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50418&languageType=1",
-        "published_date": "2026-11-01",
-        "summary": "職位: 二級懲教助理; 部門: 懲教署; 職位編號: 50418; 薪酬: 港幣每月24555元; 截止: 全年接受申請",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50500&languageType=1",
+        "published_date": "2026-12-01",
+        "summary": "職位: 二級懲教助理; 部門: 懲教署; 職位編號: 50500; 薪酬: 港幣每月24555元; 截止: 全年接受申請",
         "source_name": "公務員事務局",
         "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
         "content_type": "job",
@@ -140,9 +140,9 @@
       },
       {
         "title": "消防隊長（行動）",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50130&languageType=1",
-        "published_date": "2026-07-01",
-        "summary": "職位: 消防隊長（行動）; 部門: 消防處; 職位編號: 50130; 薪酬: 港幣每月49300元; 截止: 全年接受申請",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50502&languageType=1",
+        "published_date": "2026-12-01",
+        "summary": "職位: 消防隊長（行動）; 部門: 消防處; 職位編號: 50502; 薪酬: 港幣每月49300元; 截止: 全年接受申請",
         "source_name": "公務員事務局",
         "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
         "content_type": "job",
@@ -182,9 +182,9 @@
       },
       {
         "title": "入境事務助理員",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50406&languageType=1",
-        "published_date": "2026-11-01",
-        "summary": "職位: 入境事務助理員; 部門: 入境事務處; 職位編號: 50406; 薪酬: 港幣每月25620元; 截止: 全年接受申請",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50499&languageType=1",
+        "published_date": "2026-12-01",
+        "summary": "職位: 入境事務助理員; 部門: 入境事務處; 職位編號: 50499; 薪酬: 港幣每月25620元; 截止: 全年接受申請",
         "source_name": "公務員事務局",
         "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
         "content_type": "job",
@@ -298,14 +298,74 @@
     "announcements": [],
     "policy_news": [
       {
-        "title": "行政長官祝賀神舟二十三號載人飛行任務取得圓滿成功",
-        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112900502.htm",
-        "published_date": "2026-11-30",
+        "title": "特區政府舉行行政長官反恐督導組第二次會議（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100318.htm",
+        "published_date": "2026-12-01",
         "summary": "",
         "source_name": "政府新聞處",
         "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
         "content_type": "policy_news",
         "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "創新科技及工業局常任秘書長出席第四季「理大北都未來論壇」致辭（只有中文）（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100294.htm",
+        "published_date": "2026-12-01",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "civil_service",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "行政長官祝賀神舟二十三號載人飛行任務取得圓滿成功",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112900502.htm",
+        "published_date": "2026-11-30",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/30c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "行政長官在明匯智庫成立十周年慶祝酒會致辭（只有中文）（附短片）",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112700284.htm",
+        "published_date": "2026-11-30",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/30c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "立法會將審議《2026年僱員再培訓（修訂）條例草案》",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000593.htm",
+        "published_date": "2026-11-30",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/30c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "市區重建局董事會任命",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000457.htm",
+        "published_date": "2026-11-30",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202611/30c.htm",
+        "content_type": "policy_news",
+        "category": "civil_service",
         "subtopic": "",
         "is_urgent": false
       },
@@ -536,70 +596,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "《2026年商船（註冊）（修訂）條例草案》明日刊憲",
-        "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600286.htm",
-        "published_date": "2026-11-26",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/26c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "​行政長官在2026粵港澳大灣區服務貿易大會（廣州）開幕式暨「AI+」服務貿易專題對接活動致辭（只有中文）（附短片）",
-        "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112500391.htm",
-        "published_date": "2026-11-26",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/26c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "​立法會：教育局副局長就「把握香港參與國家航天發展及北都大學城建設機遇，全方位助力香港航天科技發展邁向新高度」議員議案總結發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600302.htm",
-        "published_date": "2026-11-26",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/26c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "財政司司長在倫敦與工商金融界交流（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500129.htm",
-        "published_date": "2026-11-25",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/25c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "行政長官探訪宏福苑火災受影響居民（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500424.htm",
-        "published_date": "2026-11-25",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202611/25c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-11-30"
+  "jobs_last_updated": "2026-12-01"
 }
