@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-01",
+  "generated_date": "2026-12-02",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -303,7 +303,7 @@
         "published_date": "2026-12-01",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/01c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -315,7 +315,7 @@
         "published_date": "2026-12-01",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/01c.htm",
         "content_type": "policy_news",
         "category": "civil_service",
         "subtopic": "",
@@ -601,5 +601,5 @@
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-01"
+  "jobs_last_updated": "2026-12-02"
 }
