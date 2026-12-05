@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-04",
+  "generated_date": "2026-12-05",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -7,7 +7,7 @@
     "exam_updates": 3,
     "announcements": 0,
     "policy_news": 25,
-    "source_updates": 1,
+    "source_updates": 4,
     "urgent_count": 2
   },
   "triggers": {
@@ -354,12 +354,24 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "財政司司長出席中九龍繞道（九龍灣段）通車儀式致辭（只有中文）",
+        "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500235.htm",
+        "published_date": "2026-12-05",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
         "title": "食環署勒令十三名小販管理主任職系人員即時停職及已啓動正式紀律處分程序",
         "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400485.htm",
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "civil_service",
         "subtopic": "",
@@ -371,7 +383,7 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "security_law",
         "subtopic": "",
@@ -383,7 +395,7 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "security_law",
         "subtopic": "",
@@ -395,7 +407,7 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "security_law",
         "subtopic": "",
@@ -407,7 +419,7 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "security_law",
         "subtopic": "",
@@ -419,7 +431,7 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "immigration",
         "subtopic": "enforcement",
@@ -431,7 +443,7 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "security_law",
         "subtopic": "",
@@ -443,7 +455,19 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
+        "content_type": "policy_news",
+        "category": "security_law",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "二○二六年「國家憲法日」座談會圓滿舉辦（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400586.htm",
+        "published_date": "2026-12-04",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "security_law",
         "subtopic": "",
@@ -455,7 +479,19 @@
         "published_date": "2026-12-04",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
+        "content_type": "policy_news",
+        "category": "security_law",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "​律政司副司長在慶祝國家憲法日專題論壇—北部都會區系列講座致辭（只有中文）（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400602.htm",
+        "published_date": "2026-12-04",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/04c.htm",
         "content_type": "policy_news",
         "category": "security_law",
         "subtopic": "",
@@ -616,51 +652,45 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "立法會：政務司司長提交回應《申訴專員年報2025／26》政府覆文致辭全文",
-        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200355.htm",
-        "published_date": "2026-12-02",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/02c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會：政務司司長動議通過《法律援助條例》及《刑事訴訟程序條例》擬議決議案發言（只有中文）（二）",
-        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200730.htm",
-        "published_date": "2026-12-02",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/02c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會：政務司司長動議通過《法律援助條例》及《刑事訴訟程序條例》擬議決議案發言（只有中文）（一）",
-        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200729.htm",
-        "published_date": "2026-12-02",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/02c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": [
+      {
+        "title": "官方頁段落更新：綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）",
+        "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
+        "change_type": "modified",
+        "heading": "綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）",
+        "excerpt": "綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）由公務員事務局舉辦。有關綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）的最新資料會在本網頁公布。請不時瀏覽本網頁以獲取最新消息。 10月於香港舉行的綜合招聘考試 於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國",
+        "is_relevant": true,
+        "source_name": "公務員事務局",
+        "content_type": "source_update"
+      },
       {
         "title": "官方頁段落更新：於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」",
         "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
         "change_type": "modified",
         "heading": "於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」",
-        "excerpt": "於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」將會在2026年12月5日如期舉行。考生應於考試當日前往試場前 再次 瀏覽本網頁。 為方便在香港以外地區升學或居住的考生，綜合招聘考試及紙本形式的「基本法及香港國安法測試」（學位／專業程度職系）亦將於 2026年12月5日 在香港",
+        "excerpt": "於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」在2026年12月5日如期舉行。考生應在今日前往試場前 再次 瀏覽本網頁。 為方便在香港以外地區升學或居住的考生，綜合招聘考試及紙本形式的「基本法及香港國安法測試」（學位／專業程度職系）亦將於 2026年12月5日 在香港以外的七",
+        "is_relevant": true,
+        "source_name": "公務員事務局",
+        "content_type": "source_update"
+      },
+      {
+        "title": "官方頁段落刪除：投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
+        "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
+        "change_type": "removed",
+        "heading": "投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
+        "excerpt": "政府於本年9月展開2026至27年度政務主任、二級行政主任、助理新聞主任（一般工作）、二級助理貿易主任、二級管理參議主任及二級運輸主任的招聘工作，招聘已截止申請。應徵上述職位的人士必須取得「基本法及香港國安法測試」（學位／專業程度職系）的及格成績，方符合相關的入職條件。尚未取得「基本法及香港國安法測",
+        "is_relevant": true,
+        "source_name": "公務員事務局",
+        "content_type": "source_update"
+      },
+      {
+        "title": "官方頁段落刪除：投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
+        "url": "https://www.csb.gov.hk/tc_chi/recruit/2934.html",
+        "change_type": "removed",
+        "heading": "投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
+        "excerpt": "政府於本年9月展開2026至27年度政務主任、二級行政主任、助理新聞主任（一般工作）、二級助理貿易主任、二級管理參議主任及二級運輸主任的招聘工作，招聘已截止申請。應徵上述職位的人士必須取得「基本法及香港國安法測試」（學位╱專業程度職系）的及格成績，方符合相關的入職條件。尚未取得「基本法及香港國安法測",
         "is_relevant": true,
         "source_name": "公務員事務局",
         "content_type": "source_update"
@@ -668,5 +698,5 @@
     ]
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-04"
+  "jobs_last_updated": "2026-12-05"
 }
