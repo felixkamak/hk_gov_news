@@ -1,13 +1,13 @@
 {
-  "generated_date": "2026-12-05",
+  "generated_date": "2026-12-06",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
     "job_openings": 21,
-    "exam_updates": 3,
+    "exam_updates": 2,
     "announcements": 0,
     "policy_news": 25,
-    "source_updates": 4,
+    "source_updates": 1,
     "urgent_count": 2
   },
   "triggers": {
@@ -323,20 +323,6 @@
         "is_exam_track": false
       },
       {
-        "title": "綜合招聘考試（境外場）",
-        "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
-        "published_date": "",
-        "summary": "境外場暫定 2026-12-05 舉行（北京、上海、倫敦、紐約、多倫多、溫哥華、悉尼）。詳情將於稍後公布。",
-        "source_name": "公務員事務局",
-        "source_url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
-        "content_type": "exam",
-        "closing_date": "",
-        "salary": "",
-        "department": "",
-        "is_urgent": false,
-        "is_exam_track": false
-      },
-      {
         "title": "數碼化基本法及香港國安法測試（全年）",
         "url": "https://www.csb.gov.hk/tc_chi/recruit/2934.html",
         "published_date": "",
@@ -354,12 +340,12 @@
     "announcements": [],
     "policy_news": [
       {
-        "title": "財政司司長出席中九龍繞道（九龍灣段）通車儀式致辭（只有中文）",
+        "title": "財政司司長出席中九龍繞道（九龍灣段）通車儀式致辭（只有中文）（附圖／短片）",
         "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500235.htm",
         "published_date": "2026-12-05",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/05c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -656,41 +642,11 @@
     ],
     "source_updates": [
       {
-        "title": "官方頁段落更新：綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）",
-        "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
-        "change_type": "modified",
-        "heading": "綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）",
-        "excerpt": "綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）由公務員事務局舉辦。有關綜合招聘考試及「基本法及香港國安法測試」（學位／專業程度職系）的最新資料會在本網頁公布。請不時瀏覽本網頁以獲取最新消息。 10月於香港舉行的綜合招聘考試 於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國",
-        "is_relevant": true,
-        "source_name": "公務員事務局",
-        "content_type": "source_update"
-      },
-      {
         "title": "官方頁段落更新：於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」",
         "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
         "change_type": "modified",
         "heading": "於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」",
-        "excerpt": "於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」在2026年12月5日如期舉行。考生應在今日前往試場前 再次 瀏覽本網頁。 為方便在香港以外地區升學或居住的考生，綜合招聘考試及紙本形式的「基本法及香港國安法測試」（學位／專業程度職系）亦將於 2026年12月5日 在香港以外的七",
-        "is_relevant": true,
-        "source_name": "公務員事務局",
-        "content_type": "source_update"
-      },
-      {
-        "title": "官方頁段落刪除：投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
-        "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
-        "change_type": "removed",
-        "heading": "投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
-        "excerpt": "政府於本年9月展開2026至27年度政務主任、二級行政主任、助理新聞主任（一般工作）、二級助理貿易主任、二級管理參議主任及二級運輸主任的招聘工作，招聘已截止申請。應徵上述職位的人士必須取得「基本法及香港國安法測試」（學位／專業程度職系）的及格成績，方符合相關的入職條件。尚未取得「基本法及香港國安法測",
-        "is_relevant": true,
-        "source_name": "公務員事務局",
-        "content_type": "source_update"
-      },
-      {
-        "title": "官方頁段落刪除：投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
-        "url": "https://www.csb.gov.hk/tc_chi/recruit/2934.html",
-        "change_type": "removed",
-        "heading": "投考六個公務員職位人士請盡早報考「基本法及香港國安法測試」",
-        "excerpt": "政府於本年9月展開2026至27年度政務主任、二級行政主任、助理新聞主任（一般工作）、二級助理貿易主任、二級管理參議主任及二級運輸主任的招聘工作，招聘已截止申請。應徵上述職位的人士必須取得「基本法及香港國安法測試」（學位╱專業程度職系）的及格成績，方符合相關的入職條件。尚未取得「基本法及香港國安法測",
+        "excerpt": "於香港以外七個城市（包括北京、上海、倫敦、紐約、多倫多、溫哥華及悉尼）舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」已於 2026年12月5日 完成。考試成績將於 2026年12月30日 或之前以 電子成績證書 形式發放。 電郵 向考生發送附有電子成績證書的下載連結。考生如在2026年12",
         "is_relevant": true,
         "source_name": "公務員事務局",
         "content_type": "source_update"
@@ -698,5 +654,5 @@
     ]
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-05"
+  "jobs_last_updated": "2026-12-06"
 }
