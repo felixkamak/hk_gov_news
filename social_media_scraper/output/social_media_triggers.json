@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -7,7 +7,7 @@
     "exam_updates": 2,
     "announcements": 0,
     "policy_news": 25,
-    "source_updates": 1,
+    "source_updates": 0,
     "urgent_count": 2
   },
   "triggers": {
@@ -340,6 +340,54 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "香港特區立法會強烈不滿和堅決反對美國聯同個別國家發表所謂中‍國人權狀況聯合聲明",
+        "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600586.htm",
+        "published_date": "2026-12-06",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/06c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "財政司司長率團訪問西安、重慶和成都",
+        "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600276.htm",
+        "published_date": "2026-12-06",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/06c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "財政司司長出席「選擇資訊通」流動應用程式啟動禮致辭（只有中文）（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600417.htm",
+        "published_date": "2026-12-06",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/06c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "特首政策組組長出席2026珠海論壇開幕式及主論壇致辭（只有中文）（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120400457.htm",
+        "published_date": "2026-12-06",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/06c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
         "title": "財政司司長出席中九龍繞道（九龍灣段）通車儀式致辭（只有中文）（附圖／短片）",
         "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500235.htm",
         "published_date": "2026-12-05",
@@ -590,69 +638,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "行政長官在2026年讀懂中國國際會議（廣州）開幕式及香港專題論壇致辭（只有中文）（附短片）",
-        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120100499.htm",
-        "published_date": "2026-12-02",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/02c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "落實優惠稅制的修訂條例草案刊憲",
-        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200455.htm",
-        "published_date": "2026-12-02",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/02c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會：政務司司長根據《法律援助條例》及《刑事訴訟程序條例》動議擬議決議案致辭全文",
-        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200709.htm",
-        "published_date": "2026-12-02",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/02c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會：政務司司長根據《法律援助條例》及《刑事訴訟程序條例》動議擬議決議案總結發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200728.htm",
-        "published_date": "2026-12-02",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/02c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
-    "source_updates": [
-      {
-        "title": "官方頁段落更新：於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」",
-        "url": "https://www.csb.gov.hk/tc_chi/recruit/cre/949.html",
-        "change_type": "modified",
-        "heading": "於香港以外地區舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」",
-        "excerpt": "於香港以外七個城市（包括北京、上海、倫敦、紐約、多倫多、溫哥華及悉尼）舉行的綜合招聘考試及紙本形式的「基本法及香港國安法測試」已於 2026年12月5日 完成。考試成績將於 2026年12月30日 或之前以 電子成績證書 形式發放。 電郵 向考生發送附有電子成績證書的下載連結。考生如在2026年12",
-        "is_relevant": true,
-        "source_name": "公務員事務局",
-        "content_type": "source_update"
-      }
-    ]
+    "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-06"
+  "jobs_last_updated": "2026-12-07"
 }
