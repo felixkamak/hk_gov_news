@@ -2,9 +2,33 @@
   "iso_week": "2026-W50",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "last_updated": "2026-12-11",
-  "count": 78,
+  "last_updated": "2026-12-12",
+  "count": 81,
   "items": [
+    {
+      "title": "行政長官參觀第60屆工展會後會見傳媒談話內容（只有中文）（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200312.htm",
+      "published_date": "2026-12-12",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+      "content_type": "policy_news",
+      "category": "policy",
+      "subtopic": "",
+      "is_urgent": false
+    },
+    {
+      "title": "香港特區立法會強烈不滿和堅決反對美國「國會及行政當局中國委員會」報告",
+      "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100835.htm",
+      "published_date": "2026-12-11",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
+      "content_type": "policy_news",
+      "category": "policy",
+      "subtopic": "",
+      "is_urgent": false
+    },
     {
       "title": "醫務衞生局局長在立法會衞生事務委員會會議就社區藥房計劃的開場發言（只有中文）",
       "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100365.htm",
@@ -74,6 +98,18 @@
       "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
       "content_type": "policy_news",
       "category": "civil_service",
+      "subtopic": "",
+      "is_urgent": false
+    },
+    {
+      "title": "立法會主席年結記者會談話內容",
+      "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100548.htm",
+      "published_date": "2026-12-11",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
+      "content_type": "policy_news",
+      "category": "policy",
       "subtopic": "",
       "is_urgent": false
     },
