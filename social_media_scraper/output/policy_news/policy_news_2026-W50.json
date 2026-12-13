@@ -2,9 +2,21 @@
   "iso_week": "2026-W50",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "last_updated": "2026-12-12",
-  "count": 81,
+  "last_updated": "2026-12-13",
+  "count": 82,
   "items": [
+    {
+      "title": "《財政預算案》公眾諮詢正式展開",
+      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm",
+      "published_date": "2026-12-13",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+      "content_type": "policy_news",
+      "category": "policy",
+      "subtopic": "",
+      "is_urgent": false
+    },
     {
       "title": "行政長官參觀第60屆工展會後會見傳媒談話內容（只有中文）（附圖／短片）",
       "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200312.htm",
