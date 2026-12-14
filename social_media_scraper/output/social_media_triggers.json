@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -326,12 +326,48 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "行政長官在中共二十屆五中全會精神宣講會後會見傳媒談話內容（只有中文）（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400402.htm",
+        "published_date": "2026-12-14",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "行政長官出席中共二十屆五中全會精神宣講會開場發言（只有中文）（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400245.htm",
+        "published_date": "2026-12-14",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "創新科技及工業局局長出席立法會資訊科技及廣播事務委員會會議就開設人工智能專員及前沿科技專組組長職位的開場發言（只有中文）",
+        "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400463.htm",
+        "published_date": "2026-12-14",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
         "title": "《財政預算案》公眾諮詢正式展開",
         "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm",
         "published_date": "2026-12-13",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/13c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -588,46 +624,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "立法會：勞工及福利局局長就「優化『平安三寶』執行及推廣機制」動議辯論總結發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000377.htm",
-        "published_date": "2026-12-10",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/10c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會內務委員會年結記者會談話內容",
-        "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000535.htm",
-        "published_date": "2026-12-10",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/10c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "​財政司司長轉抵成都訪問（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000640.htm",
-        "published_date": "2026-12-10",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/10c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-13"
+  "jobs_last_updated": "2026-12-14"
 }
