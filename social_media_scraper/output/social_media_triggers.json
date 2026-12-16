@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -326,12 +326,36 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "委任賑災基金諮詢委員會委員",
+        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600248.htm",
+        "published_date": "2026-12-16",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "civil_service",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "創新科技及工業局常任秘書長出席香港創科發展協會第五屆理事會就職典禮致辭（只有中文）（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600264.htm",
+        "published_date": "2026-12-16",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "content_type": "policy_news",
+        "category": "civil_service",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
         "title": "行政長官出席2025-26香港工商業獎頒獎典禮致辭（只有中文）（附圖／短片）",
         "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500225.htm",
         "published_date": "2026-12-15",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -343,7 +367,7 @@
         "published_date": "2026-12-15",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -355,7 +379,7 @@
         "published_date": "2026-12-15",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -367,7 +391,7 @@
         "published_date": "2026-12-15",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -379,7 +403,7 @@
         "published_date": "2026-12-15",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
         "content_type": "policy_news",
         "category": "policy",
         "subtopic": "",
@@ -391,7 +415,7 @@
         "published_date": "2026-12-15",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
         "content_type": "policy_news",
         "category": "civil_service",
         "subtopic": "",
@@ -403,7 +427,7 @@
         "published_date": "2026-12-15",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
         "content_type": "policy_news",
         "category": "civil_service",
         "subtopic": "",
@@ -600,34 +624,10 @@
         "category": "civil_service",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "​公務員事務局局長探訪選舉事務處（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100308.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "security_law",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "​​醫務衞生局局長在立法會衞生事務委員會會議就規管基層醫療的立法建議的開場發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100330.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-15"
+  "jobs_last_updated": "2026-12-16"
 }
