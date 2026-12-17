@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -326,12 +326,36 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "香港海關、國家海關總署緝私局及澳洲邊境執法局聯合行動瓦解跨國私煙走私集團並檢獲約一億支私煙（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600492.htm",
+        "published_date": "2026-12-16",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
+        "content_type": "policy_news",
+        "category": "immigration",
+        "subtopic": "border",
+        "is_urgent": false
+      },
+      {
+        "title": "立法會發展新質生產力小組委員會參觀數碼港創科加速器平台（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600608.htm",
+        "published_date": "2026-12-16",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
         "title": "委任賑災基金諮詢委員會委員",
         "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600248.htm",
         "published_date": "2026-12-16",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
         "content_type": "policy_news",
         "category": "civil_service",
         "subtopic": "",
@@ -343,10 +367,22 @@
         "published_date": "2026-12-16",
         "summary": "",
         "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
         "content_type": "policy_news",
         "category": "civil_service",
         "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "優化香港居民使用e-道服務的安排",
+        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600433.htm",
+        "published_date": "2026-12-16",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
+        "content_type": "policy_news",
+        "category": "immigration",
+        "subtopic": "border",
         "is_urgent": false
       },
       {
@@ -588,46 +624,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "委任授勳及非官守太平紳士遴選委員會成員",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100265.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "civil_service",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "​醫務衞生局副局長在立法會衞生事務委員會會議就注資愛滋病信託基金開場發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100302.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "​政府宣布高層官員任命（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100301.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "civil_service",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-16"
+  "jobs_last_updated": "2026-12-17"
 }

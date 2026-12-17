@@ -2,9 +2,33 @@
   "iso_week": "2026-W51",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "last_updated": "2026-12-16",
-  "count": 12,
+  "last_updated": "2026-12-17",
+  "count": 15,
   "items": [
+    {
+      "title": "香港海關、國家海關總署緝私局及澳洲邊境執法局聯合行動瓦解跨國私煙走私集團並檢獲約一億支私煙（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600492.htm",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
+      "content_type": "policy_news",
+      "category": "immigration",
+      "subtopic": "border",
+      "is_urgent": false
+    },
+    {
+      "title": "立法會發展新質生產力小組委員會參觀數碼港創科加速器平台（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600608.htm",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
+      "content_type": "policy_news",
+      "category": "policy",
+      "subtopic": "",
+      "is_urgent": false
+    },
     {
       "title": "委任賑災基金諮詢委員會委員",
       "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600248.htm",
@@ -27,6 +51,18 @@
       "content_type": "policy_news",
       "category": "civil_service",
       "subtopic": "",
+      "is_urgent": false
+    },
+    {
+      "title": "優化香港居民使用e-道服務的安排",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600433.htm",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
+      "content_type": "policy_news",
+      "category": "immigration",
+      "subtopic": "border",
       "is_urgent": false
     },
     {
