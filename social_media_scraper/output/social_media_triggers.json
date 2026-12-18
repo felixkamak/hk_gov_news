@@ -1,12 +1,12 @@
 {
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
-    "job_openings": 20,
+    "job_openings": 25,
     "exam_updates": 2,
     "announcements": 0,
-    "policy_news": 25,
+    "policy_news": 21,
     "source_updates": 0,
     "urgent_count": 2
   },
@@ -111,18 +111,18 @@
         "is_exam_track": false
       },
       {
-        "title": "消防員（行動／海務）",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50505&languageType=1",
-        "published_date": "2026-12-04",
-        "summary": "職位: 消防員（行動／海務）; 部門: 消防處; 職位編號: 50505; 薪酬: 港幣每月25980元; 截止: 2026-12-17",
+        "title": "二級系統分析／程序編製主任",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50528&languageType=1",
+        "published_date": "2026-12-18",
+        "summary": "職位: 二級系統分析／程序編製主任; 部門: 數字政策辦公室; 職位編號: 50528; 薪酬: 港幣每月37585元; 截止: 2027-01-08",
         "source_name": "公務員事務局",
         "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
         "content_type": "job",
-        "closing_date": "2026-12-17",
-        "salary": "港幣每月25980元",
-        "department": "消防處",
+        "closing_date": "2027-01-08",
+        "salary": "港幣每月37585元",
+        "department": "數字政策辦公室",
         "is_urgent": false,
-        "is_exam_track": true
+        "is_exam_track": false
       },
       {
         "title": "消防隊長（行動）",
@@ -137,6 +137,20 @@
         "department": "消防處",
         "is_urgent": false,
         "is_exam_track": true
+      },
+      {
+        "title": "飛機技術主任 (航空電子)",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50507&languageType=1",
+        "published_date": "2026-12-18",
+        "summary": "職位: 飛機技術主任 (航空電子); 部門: 政府飛行服務隊; 職位編號: 50507; 薪酬: 港幣每月25265元; 截止: 2026-12-31",
+        "source_name": "公務員事務局",
+        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
+        "content_type": "job",
+        "closing_date": "2026-12-31",
+        "salary": "港幣每月25265元",
+        "department": "政府飛行服務隊",
+        "is_urgent": false,
+        "is_exam_track": false
       },
       {
         "title": "二級工人",
@@ -195,6 +209,34 @@
         "is_exam_track": true
       },
       {
+        "title": "管工",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50533&languageType=1",
+        "published_date": "2026-12-18",
+        "summary": "職位: 管工; 部門: 房屋署; 職位編號: 50533; 薪酬: 港幣每月22590元; 截止: 2027-01-01",
+        "source_name": "公務員事務局",
+        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
+        "content_type": "job",
+        "closing_date": "2027-01-01",
+        "salary": "港幣每月22590元",
+        "department": "房屋署",
+        "is_urgent": false,
+        "is_exam_track": false
+      },
+      {
+        "title": "技術主任(屋宇裝備)",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50532&languageType=1",
+        "published_date": "2026-12-18",
+        "summary": "職位: 技術主任(屋宇裝備); 部門: 房屋署; 職位編號: 50532; 薪酬: 港幣每月25620元; 截止: 2027-01-01",
+        "source_name": "公務員事務局",
+        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
+        "content_type": "job",
+        "closing_date": "2027-01-01",
+        "salary": "港幣每月25620元",
+        "department": "房屋署",
+        "is_urgent": false,
+        "is_exam_track": false
+      },
+      {
         "title": "入境事務助理員",
         "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50499&languageType=1",
         "published_date": "2026-12-01",
@@ -209,6 +251,20 @@
         "is_exam_track": true
       },
       {
+        "title": "二級工人",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50498&languageType=1",
+        "published_date": "2026-12-18",
+        "summary": "職位: 二級工人; 部門: 司法機構; 職位編號: 50498; 薪酬: 港幣每月15480元; 截止: 2026-12-31",
+        "source_name": "公務員事務局",
+        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
+        "content_type": "job",
+        "closing_date": "2026-12-31",
+        "salary": "港幣每月15480元",
+        "department": "司法機構",
+        "is_urgent": false,
+        "is_exam_track": false
+      },
+      {
         "title": "技術主任(製圖)",
         "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50472&languageType=1",
         "published_date": "2026-12-04",
@@ -219,6 +275,20 @@
         "closing_date": "2026-12-21",
         "salary": "港幣每月25620元",
         "department": "地政總署",
+        "is_urgent": false,
+        "is_exam_track": false
+      },
+      {
+        "title": "技工（打磨／燒焊）",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50531&languageType=1",
+        "published_date": "2026-12-18",
+        "summary": "職位: 技工（打磨／燒焊）; 部門: 海事處; 職位編號: 50531; 薪酬: 港幣每月19930元; 截止: 2027-01-05",
+        "source_name": "公務員事務局",
+        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
+        "content_type": "job",
+        "closing_date": "2027-01-05",
+        "salary": "港幣每月19930元",
+        "department": "海事處",
         "is_urgent": false,
         "is_exam_track": false
       },
@@ -325,6 +395,54 @@
     ],
     "announcements": [],
     "policy_news": [
+      {
+        "title": "香港與哈薩克斯坦簽署互免簽證協定的修訂議定書（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700419.htm",
+        "published_date": "2026-12-17",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
+        "content_type": "policy_news",
+        "category": "immigration",
+        "subtopic": "dept",
+        "is_urgent": false
+      },
+      {
+        "title": "行政長官與東帝汶總理會面（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700417.htm",
+        "published_date": "2026-12-17",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "立法會研究「生態＋旅遊」事宜小組委員會考察大帽山郊野公園及米埔自然護理區（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700610.htm",
+        "published_date": "2026-12-17",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "立法會工商及創新科技事務委員會考察香港貿易發展局「出海全球通」（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700432.htm",
+        "published_date": "2026-12-17",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
       {
         "title": "香港海關、國家海關總署緝私局及澳洲邊境執法局聯合行動瓦解跨國私煙走私集團並檢獲約一億支私煙（附圖）",
         "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600492.htm",
@@ -528,106 +646,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "香港特區立法會強烈不滿和堅決反對美國「國會及行政當局中國委員會」報告",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100835.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "醫務衞生局局長在立法會衞生事務委員會會議就社區藥房計劃的開場發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100365.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "財政司司長結束訪問成都（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100415.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "財政司司長在成都出席「蓉港攜手‧揚帆啓航」伴航內地企業走向全球圓桌交流會致辭（只有中文）（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100225.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "衞生署繼續嚴厲打擊非法供應及／或管有屬未經註冊藥物針劑療程（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100574.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "immigration",
-        "subtopic": "enforcement",
-        "is_urgent": false
-      },
-      {
-        "title": "行政長官出席香港微電子研發院中試線啟動禮致辭（只有中文）（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100257.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "終審法院其他普通法適用地區非常任法官的任命",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100247.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "civil_service",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會主席年結記者會談話內容",
-        "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100548.htm",
-        "published_date": "2026-12-11",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/11c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-17"
+  "jobs_last_updated": "2026-12-18"
 }
