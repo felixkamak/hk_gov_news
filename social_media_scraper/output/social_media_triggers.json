@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-21",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -368,6 +368,18 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "行政長官前赴北京述職",
+        "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm",
+        "published_date": "2026-12-19",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/19c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
         "title": "香港特區立法會強烈不滿和反對美國「國會及行政當局中國委員會」報告",
         "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800619.htm",
         "published_date": "2026-12-18",
@@ -654,22 +666,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "發展局局長在立法會發展事務委員會會議就供水網升級計劃及第一階段工程開場發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500598.htm",
-        "published_date": "2026-12-15",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-19"
+  "jobs_last_updated": "2026-12-21"
 }
