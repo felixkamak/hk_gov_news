@@ -1,9 +1,9 @@
 {
-  "generated_date": "2026-12-21",
+  "generated_date": "2026-12-22",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
-    "job_openings": 23,
+    "job_openings": 24,
     "exam_updates": 2,
     "announcements": 0,
     "policy_news": 25,
@@ -121,6 +121,20 @@
         "closing_date": "2027-01-08",
         "salary": "港幣每月37585元",
         "department": "數字政策辦公室",
+        "is_urgent": false,
+        "is_exam_track": false
+      },
+      {
+        "title": "助理督學(學位)",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50543&languageType=1",
+        "published_date": "2026-12-22",
+        "summary": "職位: 助理督學(學位); 部門: 教育局; 職位編號: 50543; 薪酬: 港幣每月52575元; 截止: 2027-01-11",
+        "source_name": "公務員事務局",
+        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
+        "content_type": "job",
+        "closing_date": "2027-01-11",
+        "salary": "港幣每月52575元",
+        "department": "教育局",
         "is_urgent": false,
         "is_exam_track": false
       },
@@ -251,6 +265,20 @@
         "is_exam_track": true
       },
       {
+        "title": "科學主任",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50539&languageType=1",
+        "published_date": "2026-12-22",
+        "summary": "職位: 科學主任; 部門: 創新科技署; 職位編號: 50539; 薪酬: 港幣每月63100元; 截止: 2027-01-04",
+        "source_name": "公務員事務局",
+        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
+        "content_type": "job",
+        "closing_date": "2027-01-04",
+        "salary": "港幣每月63100元",
+        "department": "創新科技署",
+        "is_urgent": false,
+        "is_exam_track": false
+      },
+      {
         "title": "二級工人",
         "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50498&languageType=1",
         "published_date": "2026-12-18",
@@ -261,20 +289,6 @@
         "closing_date": "2026-12-31",
         "salary": "港幣每月15480元",
         "department": "司法機構",
-        "is_urgent": false,
-        "is_exam_track": false
-      },
-      {
-        "title": "技術主任(製圖)",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50472&languageType=1",
-        "published_date": "2026-12-04",
-        "summary": "職位: 技術主任(製圖); 部門: 地政總署; 職位編號: 50472; 薪酬: 港幣每月25620元; 截止: 2026-12-21",
-        "source_name": "公務員事務局",
-        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
-        "content_type": "job",
-        "closing_date": "2026-12-21",
-        "salary": "港幣每月25620元",
-        "department": "地政總署",
         "is_urgent": false,
         "is_exam_track": false
       },
@@ -367,6 +381,126 @@
     ],
     "announcements": [],
     "policy_news": [
+      {
+        "title": "署理行政長官出席二○二六年公務員優質服務獎勵計劃頒獎典禮致辭（只有中文）（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100517.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "civil_service",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "立法會秘書處發布「匯聚財富招商引資稅制賦能香港發展」的《專‍題快訊》",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100521.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "政制及內地事務局局長在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰開場發言（只有中文）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "security_law",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "政制及內地事務局局長在立法會政制事務委員會就香港特別行政區政府駐內地辦事處工作報告的開場發言（只有中文）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100623.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "security_law",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "公務員事務局局長出席二○二六年公務員優質服務獎勵計劃頒獎典禮致辭（只有中文）（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100588.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "civil_service",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "「跨部門反黑工專責組」委任「反黑工大使」（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100263.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "immigration",
+        "subtopic": "enforcement",
+        "is_urgent": false
+      },
+      {
+        "title": "​行政長官在北京向國家主席述職後會見傳媒開場發言（只有中文）（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100777.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "​行政長官在北京向國家主席述職後會見傳媒答問內容（附圖／短片）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100801.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "​發展局局長於立法會政府帳目委員會公開聆訊開場發言（只有中文）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100260.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "policy",
+        "subtopic": "",
+        "is_urgent": false
+      },
+      {
+        "title": "​公務員事務局局長在立法會公務員及資助機構員工事務委員會會議就優化公務員紀律機制措施實施情況的開場發言（只有中文）",
+        "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100425.htm",
+        "published_date": "2026-12-21",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/21c.htm",
+        "content_type": "policy_news",
+        "category": "civil_service",
+        "subtopic": "",
+        "is_urgent": false
+      },
       {
         "title": "行政長官前赴北京述職",
         "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm",
@@ -546,130 +680,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "立法會研究「生態＋旅遊」事宜小組委員會考察大帽山郊野公園及米埔自然護理區（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700610.htm",
-        "published_date": "2026-12-17",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會工商及創新科技事務委員會考察香港貿易發展局「出海全球通」（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700432.htm",
-        "published_date": "2026-12-17",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "香港海關、國家海關總署緝私局及澳洲邊境執法局聯合行動瓦解跨國私煙走私集團並檢獲約一億支私煙（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600492.htm",
-        "published_date": "2026-12-16",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
-        "content_type": "policy_news",
-        "category": "immigration",
-        "subtopic": "border",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會發展新質生產力小組委員會參觀數碼港創科加速器平台（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600608.htm",
-        "published_date": "2026-12-16",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "委任賑災基金諮詢委員會委員",
-        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600248.htm",
-        "published_date": "2026-12-16",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
-        "content_type": "policy_news",
-        "category": "civil_service",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "創新科技及工業局常任秘書長出席香港創科發展協會第五屆理事會就職典禮致辭（只有中文）（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600264.htm",
-        "published_date": "2026-12-16",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
-        "content_type": "policy_news",
-        "category": "civil_service",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "優化香港居民使用e-道服務的安排",
-        "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600433.htm",
-        "published_date": "2026-12-16",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/16c.htm",
-        "content_type": "policy_news",
-        "category": "immigration",
-        "subtopic": "border",
-        "is_urgent": false
-      },
-      {
-        "title": "行政長官出席2025-26香港工商業獎頒獎典禮致辭（只有中文）（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500225.htm",
-        "published_date": "2026-12-15",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會資訊科技及廣播事務委員會主席和保安事務委員會主席會見傳媒的發言（只有中文）",
-        "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500586.htm",
-        "published_date": "2026-12-15",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "立法會環境事務委員會視察長沙灣海濱、昂船洲污水處理廠及西九龍廢物轉運站（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500502.htm",
-        "published_date": "2026-12-15",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/15c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-21"
+  "jobs_last_updated": "2026-12-22"
 }
