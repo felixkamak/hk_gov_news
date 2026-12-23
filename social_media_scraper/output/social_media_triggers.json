@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -308,9 +308,9 @@
       },
       {
         "title": "助理文書主任",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50325&languageType=1",
-        "published_date": "2026-09-17",
-        "summary": "職位: 助理文書主任; 部門: 政府各局及部門; 職位編號: 50325; 薪酬: 港幣每月17545元; 截止: 全年接受申請",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50548&languageType=1",
+        "published_date": "2026-12-23",
+        "summary": "職位: 助理文書主任; 部門: 政府各局及部門; 職位編號: 50548; 薪酬: 港幣每月17545元; 截止: 全年接受申請",
         "source_name": "公務員事務局",
         "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
         "content_type": "job",
@@ -322,9 +322,9 @@
       },
       {
         "title": "文書助理",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50326&languageType=1",
-        "published_date": "2026-09-17",
-        "summary": "職位: 文書助理; 部門: 政府各局及部門; 職位編號: 50326; 薪酬: 港幣每月15485元; 截止: 全年接受申請",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50549&languageType=1",
+        "published_date": "2026-12-23",
+        "summary": "職位: 文書助理; 部門: 政府各局及部門; 職位編號: 50549; 薪酬: 港幣每月15485元; 截止: 全年接受申請",
         "source_name": "公務員事務局",
         "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
         "content_type": "job",
@@ -336,9 +336,9 @@
       },
       {
         "title": "二級私人秘書",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50327&languageType=1",
-        "published_date": "2026-09-17",
-        "summary": "職位: 二級私人秘書; 部門: 政府各局及部門; 職位編號: 50327; 薪酬: 港幣每月18675元; 截止: 全年接受申請",
+        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50550&languageType=1",
+        "published_date": "2026-12-23",
+        "summary": "職位: 二級私人秘書; 部門: 政府各局及部門; 職位編號: 50550; 薪酬: 港幣每月18675元; 截止: 全年接受申請",
         "source_name": "公務員事務局",
         "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
         "content_type": "job",
@@ -381,6 +381,18 @@
     ],
     "announcements": [],
     "policy_news": [
+      {
+        "title": "​國家安全展覽廳因擴建工程十二月二十八日起暫停開放",
+        "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200410.htm",
+        "published_date": "2026-12-22",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/22c.htm",
+        "content_type": "policy_news",
+        "category": "security_law",
+        "subtopic": "",
+        "is_urgent": false
+      },
       {
         "title": "署理行政長官出席二○二六年公務員優質服務獎勵計劃頒獎典禮致辭（只有中文）（附圖／短片）",
         "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100517.htm",
@@ -668,22 +680,10 @@
         "category": "immigration",
         "subtopic": "dept",
         "is_urgent": false
-      },
-      {
-        "title": "行政長官與東帝汶總理會面（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700417.htm",
-        "published_date": "2026-12-17",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-22"
+  "jobs_last_updated": "2026-12-23"
 }
