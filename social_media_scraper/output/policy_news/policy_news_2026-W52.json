@@ -2,9 +2,33 @@
   "iso_week": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "last_updated": "2026-12-23",
-  "count": 11,
+  "last_updated": "2026-12-24",
+  "count": 13,
   "items": [
+    {
+      "title": "衞生署嚴厲打擊非法銷售未經註冊抗肥胖症藥物（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300183.htm",
+      "published_date": "2026-12-23",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/23c.htm",
+      "content_type": "policy_news",
+      "category": "immigration",
+      "subtopic": "enforcement",
+      "is_urgent": false
+    },
+    {
+      "title": "入境處進一步擴展自助申請及領取香港身份證及旅行證件服務",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300620.htm",
+      "published_date": "2026-12-23",
+      "summary": "",
+      "source_name": "政府新聞處",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/23c.htm",
+      "content_type": "policy_news",
+      "category": "immigration",
+      "subtopic": "dept",
+      "is_urgent": false
+    },
     {
       "title": "​國家安全展覽廳因擴建工程十二月二十八日起暫停開放",
       "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200410.htm",

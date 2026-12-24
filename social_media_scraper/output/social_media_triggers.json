@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
@@ -382,6 +382,30 @@
     "announcements": [],
     "policy_news": [
       {
+        "title": "衞生署嚴厲打擊非法銷售未經註冊抗肥胖症藥物（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300183.htm",
+        "published_date": "2026-12-23",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/23c.htm",
+        "content_type": "policy_news",
+        "category": "immigration",
+        "subtopic": "enforcement",
+        "is_urgent": false
+      },
+      {
+        "title": "入境處進一步擴展自助申請及領取香港身份證及旅行證件服務",
+        "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300620.htm",
+        "published_date": "2026-12-23",
+        "summary": "",
+        "source_name": "政府新聞處",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/23c.htm",
+        "content_type": "policy_news",
+        "category": "immigration",
+        "subtopic": "dept",
+        "is_urgent": false
+      },
+      {
         "title": "​國家安全展覽廳因擴建工程十二月二十八日起暫停開放",
         "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200410.htm",
         "published_date": "2026-12-22",
@@ -656,34 +680,10 @@
         "category": "policy",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "​政府委任薪常會和紀常會成員",
-        "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800236.htm",
-        "published_date": "2026-12-18",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/18c.htm",
-        "content_type": "policy_news",
-        "category": "civil_service",
-        "subtopic": "",
-        "is_urgent": false
-      },
-      {
-        "title": "香港與哈薩克斯坦簽署互免簽證協定的修訂議定書（附圖／短片）",
-        "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700419.htm",
-        "published_date": "2026-12-17",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/17c.htm",
-        "content_type": "policy_news",
-        "category": "immigration",
-        "subtopic": "dept",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-23"
+  "jobs_last_updated": "2026-12-24"
 }
