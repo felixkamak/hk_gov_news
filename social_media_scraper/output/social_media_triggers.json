@@ -1,12 +1,12 @@
 {
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "has_content": true,
   "content_suggestion": "A類：時效資訊帖",
   "summary": {
-    "job_openings": 22,
+    "job_openings": 21,
     "exam_updates": 2,
     "announcements": 0,
-    "policy_news": 23,
+    "policy_news": 22,
     "source_updates": 0,
     "urgent_count": 2
   },
@@ -22,20 +22,6 @@
         "content_type": "job",
         "closing_date": "全年接受申請",
         "salary": "港幣每月19930元",
-        "department": "漁農自然護理署",
-        "is_urgent": false,
-        "is_exam_track": false
-      },
-      {
-        "title": "農林助理員(漁業)",
-        "url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_003_text.action?jobid=50515&languageType=1",
-        "published_date": "2026-12-11",
-        "summary": "職位: 農林助理員(漁業); 部門: 漁農自然護理署; 職位編號: 50515; 薪酬: 港幣每月22590元; 截止: 2026-12-25",
-        "source_name": "公務員事務局",
-        "source_url": "https://csboa1.csb.gov.hk/csboa/jve/JVE_001_text.action?languageType=1",
-        "content_type": "job",
-        "closing_date": "2026-12-25",
-        "salary": "港幣每月22590元",
         "department": "漁農自然護理署",
         "is_urgent": false,
         "is_exam_track": false
@@ -616,22 +602,10 @@
         "category": "civil_service",
         "subtopic": "",
         "is_urgent": false
-      },
-      {
-        "title": "行政長官前赴北京述職",
-        "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm",
-        "published_date": "2026-12-19",
-        "summary": "",
-        "source_name": "政府新聞處",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/19c.htm",
-        "content_type": "policy_news",
-        "category": "policy",
-        "subtopic": "",
-        "is_urgent": false
       }
     ],
     "source_updates": []
   },
   "jobs_fresh": true,
-  "jobs_last_updated": "2026-12-25"
+  "jobs_last_updated": "2026-12-26"
 }
